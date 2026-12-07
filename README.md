@@ -1,4 +1,4 @@
-# Water Quality Prediction and Analysis Using Machine Learning
+# Water Quality Prediction and Analysis
 
 <p align="center"><img src="images/Water_quality_image.avif")</p>
   
